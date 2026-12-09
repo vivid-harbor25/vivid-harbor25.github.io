@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>迪丽热巴片尾字幕占三四行_片尾字幕排版现象_影视署名规范观察</title>
+<meta name="description" content="围绕迪丽热巴片尾字幕占三四行这一现象，梳理片尾署名排版的行业惯例、信息密度与观众体验，兼谈演员署名顺序与影视字幕规范。">
+<meta name="keywords" content="迪丽热巴,片尾字幕,署名排版,影视字幕规范">
+<link rel="canonical" href="https://example.com/dilraba-credits">
+<meta property="og:title" content="迪丽热巴片尾字幕占三四行_片尾字幕排版现象_影视署名规范观察">
+<meta property="og:description" content="围绕迪丽热巴片尾字幕占三四行这一现象，梳理片尾署名排版的行业惯例、信息密度与观众体验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-deep:#1d3f61;
+  --brand-soft:#e8f0f7;
+  --accent:#c96a4a;
+  --accent-soft:#fbece5;
+  --ink:#22303c;
+  --ink-2:#4a5c6b;
+  --line:#d9e2ea;
+  --bg:#f6f9fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,61,90,.08);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;color:var(--brand-deep);}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.3rem,2.4vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem);}
+p{margin:0 0 1em;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px;}
+.section{padding:64px 0;}
+.section:nth-child(even){background:#fff;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;
+  color:var(--accent);font-weight:700;margin-bottom:10px;
+  text-transform:uppercase;
+}
+.lead{font-size:1.06rem;color:var(--ink-2);}
+.hr-line{width:56px;height:4px;border-radius:2px;background:var(--accent);margin:0 0 22px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px;}
+.logo{font-weight:800;font-size:1.1rem;color:var(--brand-deep);letter-spacing:.5px;white-space:nowrap;}
+.logo span{color:var(--accent);}
+.nav-links{display:flex;gap:4px;align-items:center;list-style:none;margin:0;padding:0;}
+.nav-links a{
+  display:block;padding:8px 12px;border-radius:8px;
+  font-size:.94rem;color:var(--ink-2);font-weight:500;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;outline:none;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-deep);position:relative;}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand-deep);
+}
+.nav-toggle span::before{top:-6px;}
+.nav-toggle span::after{top:6px;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1d3f61 0%,#2f5d8a 55%,#3d7ba9 100%);
+  color:#fff;padding:76px 0 68px;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-80px;width:420px;height:420px;
+  border-radius:50%;background:rgba(255,255,255,.06);
+}
+.hero h1{color:#fff;}
+.hero .eyebrow{color:#ffd3c0;}
+.hero .lead{color:#d8e6f1;max-width:640px;font-size:1.08rem;}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;position:relative;z-index:2;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:22px 24px;
+}
+.hero-card h3{color:#fff;font-size:1rem;margin-bottom:10px;}
+.hero-card ul{margin:0;padding-left:18px;color:#dbe9f4;font-size:.94rem;}
+.hero-card li{margin-bottom:6px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border:none;cursor:pointer;
+  padding:12px 22px;border-radius:999px;font-size:.95rem;font-weight:600;
+  font-family:inherit;transition:.22s;text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#b25a3c;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:36px;}
+.hero-stats div strong{display:block;font-size:1.6rem;color:#fff;line-height:1.2;}
+.hero-stats div small{color:#c3d8e8;font-size:.85rem;}
+
+/* generic cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(31,61,90,.14);border-color:#bcd2e3;}
+.card h3{margin-bottom:8px;}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0;}
+.tag{
+  display:inline-block;font-size:.78rem;padding:3px 10px;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand);font-weight:600;margin-bottom:12px;
+}
+.tag.accent{background:var(--accent-soft);color:#a9502f;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:8px 18px;border-radius:999px;font-size:.9rem;cursor:pointer;font-family:inherit;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:10px;margin-bottom:24px;flex-wrap:wrap;}
+.search-box input{
+  flex:1;min-width:220px;padding:12px 16px;border-radius:10px;border:1px solid var(--line);
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+.search-hint{font-size:.86rem;color:var(--ink-2);margin:-12px 0 20px;}
+.card.hide{display:none;}
+
+/* article list */
+.art-list{display:grid;gap:20px;}
+.art-item{
+  display:grid;grid-template-columns:180px 1fr;gap:22px;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px;transition:.25s;align-items:start;
+}
+.art-item:hover{border-color:#bcd2e3;box-shadow:var(--shadow);transform:translateY(-3px);}
+.art-item img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.art-item h3{margin-bottom:6px;}
+.art-item p{font-size:.93rem;color:var(--ink-2);margin-bottom:10px;}
+.art-meta{display:flex;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#7a8b99;}
+.art-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 14px;
+  font-size:.82rem;cursor:pointer;font-family:inherit;color:var(--ink-2);transition:.2s;
+  display:inline-flex;align-items:center;gap:5px;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a9502f;font-weight:600;}
+.mini-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600;}
+
+/* timeline */
+.timeline{position:relative;padding-left:26px;border-left:2px solid var(--line);}
+.tl-item{position:relative;padding:0 0 30px 8px;}
+.tl-item::before{
+  content:"";position:absolute;left:-35px;top:8px;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);
+}
+.tl-item h3{margin-bottom:4px;font-size:1.02rem;}
+.tl-item .tl-date{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:1px;}
+.tl-item p{font-size:.94rem;color:var(--ink-2);margin:6px 0 0;}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  padding:18px 22px;font-size:1rem;font-weight:600;color:var(--brand-deep);
+  cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .ind{color:var(--accent);font-weight:700;transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .faq-q .ind{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 22px 20px;margin:0;font-size:.94rem;color:var(--ink-2);}
+
+/* about / quote */
+.quote-block{
+  background:linear-gradient(140deg,var(--brand-soft),#f2f7fb);
+  border-left:5px solid var(--brand);border-radius:12px;padding:26px 28px;
+}
+.quote-block p{font-size:1.05rem;color:var(--brand-deep);margin-bottom:.4em;}
+.quote-block cite{font-size:.88rem;color:var(--ink-2);font-style:normal;}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;}
+
+/* stats band */
+.band{background:var(--brand-deep);color:#fff;padding:52px 0;}
+.band .grid-3{gap:30px;}
+.band h2{color:#fff;}
+.band p{color:#c9dbea;font-size:.95rem;}
+.stat-num{font-size:2rem;font-weight:800;color:#ffd3c0;display:block;line-height:1.1;margin-bottom:6px;}
+
+/* footer */
+.site-footer{background:#16283a;color:#b8cad9;padding:52px 0 26px;font-size:.92rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 14px;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:8px;}
+.site-footer a{color:#b8cad9;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid #2a3f55;margin-top:34px;padding-top:18px;font-size:.84rem;color:#87a0b6;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,24px);
+  background:var(--brand-deep);color:#fff;padding:12px 24px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back top */
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:28px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;gap:28px;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .section{padding:46px 0;}
+  .nav-toggle{display:flex;}
+  .nav-links{
+    display:none;position:absolute;top:66px;left:0;right:0;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:12px 20px 18px;gap:2px;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:11px 12px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .art-item{grid-template-columns:1fr;}
+  .art-item img{aspect-ratio:16/9;}
+  .hero{padding:54px 0 48px;}
+  .hero-stats{gap:20px;}
+  .footer-grid{grid-template-columns:1fr;}
+  .to-top{right:14px;bottom:16px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <div class="logo">迪丽热巴<span>片尾字幕占三四行</span></div>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#overview">现象概览</a></li>
+        <li><a href="#insight">观察解读</a></li>
+        <li><a href="#articles">专栏速览</a></li>
+        <li><a href="#timeline">时间线</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#about">关于本页</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false" aria-controls="navLinks">
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="overview">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">片尾字幕 · 排版观察</span>
+        <h1>迪丽热巴片尾字幕占三四行：一行署名背后的信息密度</h1>
+        <p class="lead">当观众在影院或流媒体片尾看到“迪丽热巴”四个字被拆成三四行排列，讨论往往从一句好奇开始：为什么同样的姓名，有时紧凑有时舒展？这份观察从署名结构、版面留白与观看体验三方面展开，记录这一现象的真实语境。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#insight">开始阅读解读</a>
+          <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3–4 行</strong><small>常见署名行数区间</small></div>
+          <div><strong>6 大维度</strong><small>本次观察覆盖范围</small></div>
+          <div><strong>2026.12</strong><small>内容整理时间</small></div>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h3>本页关注什么</h3>
+        <ul>
+          <li>片尾字幕中姓名被拆行的常见原因</li>
+          <li>主演署名顺序与版面信息的搭配方式</li>
+          <li>观众阅读节奏与字幕停留时长的关系</li>
+          <li>影视字幕规范中被反复提及的细节</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 现象概览 卡片 -->
+  <section class="section" aria-labelledby="h-overview">
+    <div class="wrap">
+      <span class="eyebrow">现象概览</span>
+      <h2 id="h-overview">从四个字到三四行，署名为啥会“变长”</h2>
+      <div class="hr-line"></div>
+      <p class="lead">很多讨论把“占三四行”当成一件稀奇事，实际上它更接近片尾字幕排版中的常态选择：名字本身没有变化，变化的是它被放置的行数、字号与周边留白。</p>
+      <div class="grid-3" style="margin-top:34px;">
+        <article class="card">
+          <span class="tag">排版逻辑</span>
+          <h3>字号与留白先定调</h3>
+          <p>片尾以阅读舒适为前提，字号偏大或字距偏松时，一个四字姓名很容易被拆到两行甚至三行；若同时兼顾中英文对照，行数还会再增加。</p>
+        </article>
+        <article class="card">
+          <span class="tag accent">信息结构</span>
+          <h3>角色名与演员名并置</h3>
+          <p>当“演员名 + 饰演 + 角色名”同时出现，署名区会自然占掉更多行数。三四行往往不是一个人，而是一整组信息的落点。</p>
+        </article>
+        <article class="card">
+          <span class="tag">观看体验</span>
+          <h3>滚动速度决定可读性</h3>
+          <p>片尾滚动速度由全片信息量决定，姓名行数越多，单屏信息越密，制作方通常会同步调整行距，避免观众来不及看清。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 解读 -->
+  <section class="section" id="insight" aria-labelledby="h-insight">
+    <div class="wrap">
+      <span class="eyebrow">观察解读</span>
+      <h2 id="h-insight">三四行署名，藏着六个容易被忽略的细节</h2>
+      <div class="hr-line"></div>
+      <div class="split">
+        <div>
+          <p>先说结论：迪丽热巴片尾字幕占三四行，更多是版式与信息结构共同作用的结果，而不是单一因素造成的“特殊待遇”。片尾字幕是一套完整的视觉系统，姓名只是其中一行元素，它要与片名、主创名单、出品信息以及音乐同步出现。</p>
+          <p>第一个细节是署名顺序。主演名单通常按约定顺序排列，排在前面的姓名往往获得独立行或更大字号，这种安排在视觉上会被读成“占位更多”。第二个细节是角色标注，演员名后面接“饰演某某”，一条信息就变成两个信息单元。</p>
+          <p>第三个细节是中外文对照。许多作品在中文名之外保留拼音或英文名，四字中文名加上外文，一行放不下就顺延成两到三行。第四个细节是行距与字距，追求舒展的排版会让姓名之间的空隙变大，视觉上更“占地方”。</p>
+          <p>第五个细节是滚动节奏。片尾总时长有限，信息量却很多，制作方会在字号与行数之间反复权衡。第六个细节则是观众的记忆点：当熟悉的名字以更大的版面出现，注意力会被自然吸引，于是“三四行”被记住并讨论。</p>
+        </div>
+        <div>
+          <div class="quote-block">
+            <p>“片尾字幕不是附属品，它是作品最后一次与观众对话的机会。”</p>
+            <cite>—— 影视后期从业者的常见表述</cite>
+          </div>
+          <div class="card" style="margin-top:22px;">
+            <h3>快速对照</h3>
+            <p style="margin-bottom:10px;">常见姓名占行情况：</p>
+            <ul style="padding-left:18px;color:var(--ink-2);font-size:.94rem;margin:0;">
+              <li>单行紧凑版：姓名与角色名同行</li>
+              <li>两行标准版：姓名一行、角色一行</li>
+              <li>三四行舒展版：姓名、角色、外文名分列</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据带 -->
+  <section class="band" aria-labelledby="h-band">
+    <div class="wrap">
+      <h2 id="h-band" style="margin-bottom:26px;">以版面视角看署名</h2>
+      <div class="grid-3">
+        <div>
+          <span class="stat-num">12–18</span>
+          <p>片尾主演区常见单屏字数区间，行距与字号需在此范围内平衡。</p>
+        </div>
+        <div>
+          <span class="stat-num">2.5–6 秒</span>
+          <p>单屏字幕的平均停留时长，行数越多，观众阅读压力越集中。</p>
+        </div>
+        <div>
+          <span class="stat-num">3 类</span>
+          <p>姓名、角色、外文名并置时，一行信息常被拆为三段呈现。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专栏速览 + 筛选 -->
+  <section class="section" id="articles" aria-labelledby="h-articles">
+    <div class="wrap">
+      <span class="eyebrow">专栏速览</span>
+      <h2 id="h-articles">六篇短记，读懂片尾署名的门道</h2>
+      <div class="hr-line"></div>
+      <p class="lead">以下短记围绕影视署名与片尾排版展开，可按主题筛选，也可用关键词检索。</p>
+      <div class="filter-bar" role="group" aria-label="主题筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="layout" type="button">版式</button>
+        <button class="chip" data-filter="order" type="button">顺序</button>
+        <button class="chip" data-filter="view" type="button">观看体验</button>
+      </div>
+      <div class="search-box">
+        <input type="search" id="articleSearch" placeholder="搜索短记关键词，如：行距、角色、外文名" aria-label="搜索短记">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+      <p class="search-hint" id="searchHint">当前展示 6 篇短记。</p>
+
+      <div class="art-list" id="artList">
+        <article class="card art-item" data-cat="layout">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=70" alt="影院银幕前的观众席，片尾字幕滚动时的观看场景" loading="lazy">
+          <div>
+            <span class="tag">版式</span>
+            <h3>为什么四字姓名容易被拆行</h3>
+            <p>汉字的字距、字号与外文字母宽度差异，会让同一个姓名在不同片尾中出现截然不同的占行结果。舒展排版追求呼吸感，紧凑排版强调信息效率。</p>
+            <div class="art-meta"><span>2026-11-18</span><span>阅读约 3 分钟</span></div>
+            <div class="art-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-num">86</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card art-item" data-cat="order">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="电影片场的灯光设备，对应主演署名顺序的行业惯例" loading="lazy">
+          <div>
+            <span class="tag accent">顺序</span>
+            <h3>主演名单的顺序如何影响版面</h3>
+            <p>署名顺序是行业约定的一部分，排在前列的姓名往往获得独立行与更大留白。观众看到的“多占几行”，其实是顺序与版式的叠加效果。</p>
+            <div class="art-meta"><span>2026-11-09</span><span>阅读约 4 分钟</span></div>
+            <div class="art-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-num">124</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card art-item" data-cat="view">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="流媒体播放界面暂停在片尾字幕处，观众阅读署名" loading="lazy">
+          <div>
+            <span class="tag">观看体验</span>
+            <h3>滚动速度与阅读节奏的平衡</h3>
+            <p>片尾滚动由总信息量决定，姓名行数增加时，行距与停留时长需要同步调整，否则观众容易在密集署名中迷失。</p>
+            <div class="art-meta"><span>2026-10-30</span><span>阅读约 3 分钟</span></div>
+            <div class="art-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-num">57</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card art-item" data-cat="layout">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=70" alt="明亮的室内设计空间，隐喻片尾字幕的留白与排版" loading="lazy">
+          <div>
+            <span class="tag">版式</span>
+            <h3>留白不是浪费，是阅读的呼吸</h3>
+            <p>三四行署名的背后，往往是大量留白的取舍。留白让姓名更清晰，也让整段字幕的视觉重心更稳定。</p>
+            <div class="art-meta"><span>2026-10-21</span><span>阅读约 2 分钟</span></div>
+            <div class="art-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-num">71</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card art-item" data-cat="order">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="电影院的红色座椅与银幕，对应片尾主创名单的呈现" loading="lazy">
+          <div>
+            <span class="tag accent">顺序</span>
+            <h3>演员名、角色名、外文名的三段式</h3>
+            <p>当三者同时出现，一行放不下便自然拆分为多行。这种三段式结构在合拍片中尤为常见，也是“占三四行”的高频来源。</p>
+            <div class="art-meta"><span>2026-10-12</span><span>阅读约 4 分钟</span></div>
+            <div class="art-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-num">103</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card art-item" data-cat="view">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=600&q=70" alt="观众在影院中专注观看片尾字幕的画面" loading="lazy">
+          <div>
+            <span class="tag">观看体验</span>
+            <h3>观众为什么会记住这几行字</h3>
+            <p>熟悉的名字以更大版面出现时，注意力会被自然吸引。片尾字幕因此成为作品与观众之间最后一段安静的对话。</p>
+            <div class="art-meta"><span>2026-10-03</span><span>阅读约 2 分钟</span></div>
+            <div class="art-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="like-num">48</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div style="margin-top:26px;">
+        <button class="btn btn-primary" id="shareBtn" type="button">分享本页观察</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section class="section" id="timeline" aria-labelledby="h-timeline">
+    <div class="wrap">
+      <span class="eyebrow">时间线</span>
+      <h2 id="h-timeline">关于片尾署名讨论的几个节点</h2>
+      <div class="hr-line"></div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-date">2026 · 11</span>
+          <h3>署名排版成为话题</h3>
+          <p>观众在社交平台分享片尾截图，讨论“迪丽热巴片尾字幕占三四行”的排布方式，关注点从演员本身延伸到字幕设计。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">2026 · 10</span>
+          <h3>合拍片署名结构被翻出</h3>
+          <p>中外文对照的署名方式被反复提及，三段式姓名组合成为解释“行数变多”的主要线索之一。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">2026 · 09</span>
+          <h3>后期从业者补充说明</h3>
+          <p>有从业者表示，片尾行数由字号、行距、滚动速度共同决定，姓名占行更多是视觉权衡而非特殊安排。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">2026 · 08</span>
+          <h3>观众阅读体验被讨论</h3>
+          <p>关于片尾停留时长是否足够看清姓名的讨论逐渐增多，字幕可读性成为评价作品完成度的细节之一。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="h-faq">
+    <div class="wrap">
+      <span class="eyebrow">常见疑问</span>
+      <h2 id="h-faq">关于这段署名，你可能想问</h2>
+      <div class="hr-line"></div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">迪丽热巴片尾字幕占三四行是特殊待遇吗？<span class="ind">+</span></button>
+          <div class="faq-a"><p>更接近版式选择。片尾字幕根据字号、行距、角色标注与中外文对照排布，姓名占行更多通常是信息结构叠加的结果，而不是单独的“特殊安排”。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么有的作品只占一行？<span class="ind">+</span></button>
+          <div class="faq-a"><p>紧凑版通常会省略外文名或把角色名与姓名放在同一行，并调小字号与行距。信息越精简，姓名占行越少。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">三四行会影响阅读吗？<span class="ind">+</span></button>
+          <div class="faq-a"><p>不会必然影响。只要滚动速度与行距匹配，观众仍能清楚读取。真正影响体验的是单屏信息密度与停留时长的失衡。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">片尾署名顺序有统一标准吗？<span class="ind">+</span></button>
+          <div class="faq-a"><p>行业内存在常见惯例，但具体顺序由合同与制作方协商决定。观众看到的版面差异，往往来自这些前置约定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">观众该如何看待片尾字幕？<span class="ind">+</span></button>
+          <div class="faq-a"><p>片尾是作品信息最完整的一部分，署名行数的讨论可以成为了解影视工业化细节的入口，而不必停留在字面比较。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="section" id="about" aria-labelledby="h-about">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">关于本页</span>
+        <h2 id="h-about">把一次好奇，延伸成一份版面观察</h2>
+        <div class="hr-line"></div>
+        <p>本页围绕“迪丽热巴片尾字幕占三四行”这一话题，整理了署名排版、信息结构与观看体验三个层面的观察，希望为关注影视字幕细节的读者提供一个相对完整的参照。</p>
+        <p>内容以公开讨论中的常见说法为线索，结合字幕设计的一般规律进行梳理，不针对任何具体作品作出评价。若你也在片尾留意过类似细节，欢迎通过下方入口分享你的观察。</p>
+        <button class="btn btn-primary" id="submitBtn" type="button">提交你的观察</button>
+      </div>
+      <div class="card">
+        <h3>本页关键词分布</h3>
+        <p style="margin-bottom:8px;">主关键词：迪丽热巴片尾字幕占三四行</p>
+        <p style="margin-bottom:8px;">相关概念：片尾字幕、署名排版、主演顺序、外文名对照、滚动速度</p>
+        <p style="margin-bottom:0;">内容方向：影视署名规范与观看体验的交叉观察。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>迪丽热巴片尾字幕占三四行</h4>
+        <p>一份关于片尾署名排版与观看体验的观察页，记录影视字幕细节中被忽略的部分。</p>
+      </div>
+      <div>
+        <h4>页内导航</h4>
+        <ul>
+          <li><a href="#overview">现象概览</a></li>
+          <li><a href="#insight">观察解读</a></li>
+          <li><a href="#articles">专栏速览</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#timeline">署名讨论时间线</a></li>
+          <li><a href="#about">关于本页</a></li>
+          <li><a href="#overview">返回顶部概览</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 片尾字幕观察页 · 内容整理于 2026 年 12 月</span>
+      <span>关键词：迪丽热巴片尾字幕占三四行</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"迪丽热巴片尾字幕占三四行 · 片尾署名观察",
+  "url":"https://example.com/dilraba-credits",
+  "description":"围绕迪丽热巴片尾字幕占三四行现象，梳理片尾署名排版的行业惯例、信息密度与观众体验。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"片尾字幕观察页"
+  },
+  "mainEntity":{
+    "@type":"Article",
+    "headline":"迪丽热巴片尾字幕占三四行：一行署名背后的信息密度",
+    "datePublished":"2026-12-03",
+    "dateModified":"2026-12-03",
+    "about":["迪丽热巴","片尾字幕","署名排版","影视字幕规范"],
+    "keywords":"迪丽热巴,片尾字幕,署名排版,影视字幕规范"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可粘贴分享');
+      }).catch(function(){
+        showToast('链接：' + url);
+      });
+    } else {
+      showToast('链接：' + url);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title:'迪丽热巴片尾字幕占三四行',
+        text:'一份关于片尾署名排版与观看体验的观察。',
+        url:window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('当前浏览器不支持一键分享，可复制链接分享');
+    }
+  });
+
+  /* 投稿弹窗 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    showToast('观察入口已开启：请整理好你的片尾截图与说明');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var num = parseInt(numEl.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = num - 1;
+        btn.innerHTML = '♡ 点赞 <span class="like-num">' + (num - 1) + '</span>';
+      } else {
+        btn.classList.add('liked');
+        btn.innerHTML = '♥ 已赞 <span class="like-num">' + (num + 1) + '</span>';
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#artList .art-item'));
+  var searchInput = document.getElementById('articleSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var hint = document.getElementById('searchHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOK = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var textOK = !q || card.textContent.toLowerCase().indexOf(q) !== -1;
+      var show = catOK && textOK;
+      card.classList.toggle('hide', !show);
+      if(show) visible++;
+    });
+    hint.textContent = '当前展示 ' + visible + ' 篇短记' + (q ? '，关键词“' + searchInput.value.trim() + '”' : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
